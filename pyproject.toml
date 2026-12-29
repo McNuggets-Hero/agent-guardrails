@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-guardrails"
+version = "0.1.0"
+description = "Budget hard-stop, claim lock, evidence gate, and timeout relay guardrails for multi-agent pipelines"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["agents", "llm", "orchestration", "guardrails", "multi-agent"]
+
+[project.scripts]
+agent-guardrails = "agent_guardrails.cli:main"
+
+[tool.setuptools]
+packages = ["agent_guardrails"]
